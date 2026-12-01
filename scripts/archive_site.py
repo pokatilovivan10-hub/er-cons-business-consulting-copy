@@ -28,6 +28,44 @@ PAGE_SOURCES = {
     "consent.html": SOURCE_DIR / "consent.html",
 }
 
+# Tilda derives these responsive image URLs at runtime, so they are not present
+# as literal absolute URLs in the captured HTML and must be seeded explicitly.
+RUNTIME_ASSET_URLS = {
+    "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/279x91/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+    "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/resize/500x500/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+    "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/217x152/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+    "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/279x187/center/center/-/format/webp/intek-bez-belogo.png.webp",
+    "https://optim.tildacdn.com/tild3635-3361-4637-a263-343336623135/-/format/webp/background-1400x550.png.webp",
+    "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/92x34/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+    "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/439x498/center/center/-/format/webp/image-Photoroom-2026.webp",
+    "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/301x205/center/center/-/format/webp/intek-bez-belogo.png.webp",
+    "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/302x217/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+    "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/344x168/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+    "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/1000x500/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+    "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+    "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/192x/-/format/webp/btk-group_2.png.webp",
+    "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/134x50/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+    "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/458x510/center/center/-/format/webp/image-Photoroom-2026.webp",
+    "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/192x/-/format/webp/gazprom-neft-ntc.png.webp",
+    "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/192x/-/format/webp/deloitte.png.webp",
+    "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/192x/-/format/webp/intek.png.webp",
+    "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/192x/-/format/webp/energokontrakt.png.webp",
+    "https://optim.tildacdn.com/tild3838-3166-4934-b839-383832313666/-/format/webp/_.png.webp",
+    "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/cover/360x490/center/center/-/format/webp/86cea00d-323d-45e6-8.webp",
+    "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/159x/-/format/webp/gazprom-neft-ntc.png.webp",
+    "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/159x/-/format/webp/btk-group_2.png.webp",
+    "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/159x/-/format/webp/deloitte.png.webp",
+    "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/159x/-/format/webp/intek.png.webp",
+    "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/159x/-/format/webp/energokontrakt.png.webp",
+    "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/500x700/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+    "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/153x/-/format/webp/gazprom-neft-ntc.png.webp",
+    "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/153x/-/format/webp/btk-group_2.png.webp",
+    "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/153x/-/format/webp/deloitte.png.webp",
+    "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/153x/-/format/webp/intek.png.webp",
+    "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/153x/-/format/webp/energokontrakt.png.webp",
+    "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/resize/500x400/-/format/webp/86cea00d-323d-45e6-8.webp",
+}
+
 ASSET_HOST_RE = (
     r"(?:static|optim|thb|neo|ws)\.tildacdn\.com"
     r"|neo\.tildaapi\.com"
@@ -97,7 +135,12 @@ def main() -> None:
         name: path.read_text(encoding="utf-8", errors="replace")
         for name, path in PAGE_SOURCES.items()
     }
-    queue = deque(sorted(set().union(*(extract_urls(text) for text in page_texts.values()))))
+    queue = deque(
+        sorted(
+            set().union(*(extract_urls(text) for text in page_texts.values()))
+            | RUNTIME_ASSET_URLS
+        )
+    )
     queued = set(queue)
     url_to_path: dict[str, Path] = {}
     records: list[dict[str, object]] = []
@@ -155,6 +198,15 @@ def main() -> None:
         for source, replacement in internal_replacements.items():
             text = text.replace(source, replacement)
         (SITE_DIR / page_name).write_text(text, encoding="utf-8")
+
+    # Tilda's fallback loader constructs this root-relative URL in the browser.
+    fallback_source = SITE_DIR / "assets/neo.tildacdn.com/js/tilda-fallback-advanced-1.0.min.js"
+    fallback_alias = SITE_DIR / "neo.tildacdn.com/js/tilda-fallback-advanced-1.0.min.js"
+    fallback_alias.parent.mkdir(parents=True, exist_ok=True)
+    fallback_alias.write_bytes(fallback_source.read_bytes())
+    (SITE_DIR / "tilda-fallback-advanced-1.0.min.js").write_bytes(
+        fallback_source.read_bytes()
+    )
 
     manifest = {
         "source": "https://er-cons.ru/",

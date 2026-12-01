@@ -6,7 +6,7 @@
     "page209499009.html",
     "privacy.html"
   ],
-  "asset_count": 92,
+  "asset_count": 125,
   "failed_count": 0,
   "records": [
     {
@@ -37,6 +37,141 @@
       "sha256": "cdf65e26b905a653bce60df182886b032b606940391badb1e3a655f434ca446c"
     },
     {
+      "url": "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/279x187/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/279x187/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/279x187/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 6738,
+      "sha256": "6156d67b18428f67fd0af42f2c39cf7539f1388de19be2e63d5b2265ba1cc57c"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/301x205/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/301x205/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3032-3134-4633-b066-353734313363/-/cover/301x205/center/center/-/format/webp/intek-bez-belogo.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 8608,
+      "sha256": "99c6cc77446a1c31415e493c50671db66f8cb2e5a4e61e851ecc40088d2e92e6"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/217x152/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/217x152/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/217x152/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 8340,
+      "sha256": "af265d8eeddbd3c0144277698e6736d274056965e34b6a4e87965e7e37695a0b"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/302x217/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/302x217/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3164-3131-4565-b737-393662636137/-/cover/302x217/center/center/-/format/webp/gazpromneft_ntc_logo.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 11972,
+      "sha256": "b87dfa18fc41d1849a344480d0f172028178c40d5e2f07cb69d9773b454b4819"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/439x498/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "final_url": "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/439x498/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "path": "assets/optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/439x498/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 20614,
+      "sha256": "d150c703ee63b7e530dc9141ea0a1ffb41393b821b12b2dd7225e08d37cffd66"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/458x510/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "final_url": "https://optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/458x510/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "path": "assets/optim.tildacdn.com/tild3536-3966-4034-b838-646361623537/-/cover/458x510/center/center/-/format/webp/image-Photoroom-2026.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 21620,
+      "sha256": "db924948f49511a2c93c02e65d72fe5d6adf53c1d71d2dd5d93fa1a15aa8247d"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/153x/-/format/webp/energokontrakt.png.webp",
+      "final_url": "https://static.tildacdn.com/tild3537-3331-4633-a565-336239393937/energokontrakt.png",
+      "path": "assets/optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/153x/-/format/webp/energokontrakt.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 62508,
+      "sha256": "f49bf82e3d1b423dbb8f51f6e017447f70bba311366cea21e39e0787c64fd34c"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/159x/-/format/webp/energokontrakt.png.webp",
+      "final_url": "https://static.tildacdn.com/tild3537-3331-4633-a565-336239393937/energokontrakt.png",
+      "path": "assets/optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/159x/-/format/webp/energokontrakt.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 62508,
+      "sha256": "f49bf82e3d1b423dbb8f51f6e017447f70bba311366cea21e39e0787c64fd34c"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/192x/-/format/webp/energokontrakt.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/192x/-/format/webp/energokontrakt.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3537-3331-4633-a565-336239393937/-/resize/192x/-/format/webp/energokontrakt.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 5168,
+      "sha256": "bae48c012344504ffca3d7d6442950274be0558375cc6b8e76bbc748b3336b7b"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3635-3361-4637-a263-343336623135/-/format/webp/background-1400x550.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3635-3361-4637-a263-343336623135/-/format/webp/background-1400x550.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3635-3361-4637-a263-343336623135/-/format/webp/background-1400x550.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 4446,
+      "sha256": "63fe22009d460e9f5a5eedafbc634c7002b64916fd94fa5a865eb3f240268ed3"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/cover/360x490/center/center/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "final_url": "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/cover/360x490/center/center/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "path": "assets/optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/cover/360x490/center/center/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 5424,
+      "sha256": "0e20e34be8184963a662bb08d38c8d34baf884fb14d15a929c1d52c1ff0ec914"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/resize/500x400/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "final_url": "https://optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "path": "assets/optim.tildacdn.com/tild3738-6238-4737-b765-623566663539/-/resize/500x400/-/format/webp/86cea00d-323d-45e6-8.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 24336,
+      "sha256": "1fe99be04c3fbcf7b209f02ab20eb097904febabc09429d22822c95c00233e12"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/134x50/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/134x50/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/134x50/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 2372,
+      "sha256": "e15a9f30d9f41fa8aabd7d0c6d80ccf4e4fcfdc33076126bba7a53a24845ca42"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/92x34/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/92x34/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3765-3962-4534-b464-353934306135/-/cover/92x34/center/center/-/format/webp/CMA-mark-D1E3F6-tran.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 1514,
+      "sha256": "2b3618aed04c219306dc777fd4748457b048de8c246eafbedf5fbe6fdce63c1f"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild3838-3166-4934-b839-383832313666/-/format/webp/_.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild3838-3166-4934-b839-383832313666/-/format/webp/_.png.webp",
+      "path": "assets/optim.tildacdn.com/tild3838-3166-4934-b839-383832313666/-/format/webp/_.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 1230,
+      "sha256": "be9eb4d63d92dfebe8e731e7da3761bae87fa29b6073e73cd6bb5c59e609a6d5"
+    },
+    {
       "url": "https://optim.tildacdn.com/tild6162-6161-4133-b737-353730373133/-/format/webp/-3.webp",
       "final_url": "https://optim.tildacdn.com/tild6162-6161-4133-b737-353730373133/-/format/webp/-3.webp",
       "path": "assets/optim.tildacdn.com/tild6162-6161-4133-b737-353730373133/-/format/webp/-3.webp",
@@ -46,13 +181,175 @@
       "sha256": "69584fedc04e7841c4276330218713d2bf9f0b0381332d5c384d5f24c60e93e1"
     },
     {
+      "url": "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/153x/-/format/webp/intek.png.webp",
+      "final_url": "https://static.tildacdn.com/tild6230-6337-4332-b433-613237623033/intek.png",
+      "path": "assets/optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/153x/-/format/webp/intek.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 21897,
+      "sha256": "5e1bf0b2d7454d79a62e3cd72c9960501abd9884910df3697651d151778098a7"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/159x/-/format/webp/intek.png.webp",
+      "final_url": "https://static.tildacdn.com/tild6230-6337-4332-b433-613237623033/intek.png",
+      "path": "assets/optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/159x/-/format/webp/intek.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 21897,
+      "sha256": "5e1bf0b2d7454d79a62e3cd72c9960501abd9884910df3697651d151778098a7"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/192x/-/format/webp/intek.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/192x/-/format/webp/intek.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6230-6337-4332-b433-613237623033/-/resize/192x/-/format/webp/intek.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 2798,
+      "sha256": "bd0fa36baffe22f4bf89ca476b7f6b96c436a40fff0e45a72242267e383d5e2b"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/153x/-/format/webp/deloitte.png.webp",
+      "final_url": "https://static.tildacdn.com/tild6234-3137-4037-b066-326163613763/deloitte.png",
+      "path": "assets/optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/153x/-/format/webp/deloitte.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 31900,
+      "sha256": "3224672f0a42f076bf7bfaa3be0d028544bcfc826ac8399f0a898c260801ad2e"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/159x/-/format/webp/deloitte.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/format/webp/deloitte.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/159x/-/format/webp/deloitte.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 13648,
+      "sha256": "88032db4ec074df10f1f70972ed803ead886958e1fbb4c7599a86991a1bcb392"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/192x/-/format/webp/deloitte.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/192x/-/format/webp/deloitte.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6234-3137-4037-b066-326163613763/-/resize/192x/-/format/webp/deloitte.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 2998,
+      "sha256": "3a14d56727541e86dd367189d3b270f3ad9308edb2c992a8d8ca0ab5410df573"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 19832,
+      "sha256": "27dd9d0d3394aef7056ac5bbb77bf3c6966f257979ecb3dc6c5f652c86fa5046"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/resize/500x500/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/resize/500x500/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/resize/500x500/-/format/webp/2cbcd16b-fb59-4757-b.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 8866,
+      "sha256": "c32c36df4a32acc21941f14d21a12e3b1098058956d561cd1fde6e3c177376f6"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/153x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "final_url": "https://static.tildacdn.com/tild6239-6335-4630-a436-306430303038/gazprom-neft-ntc.png",
+      "path": "assets/optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/153x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 47597,
+      "sha256": "740ca764a5e51702e704bcdff8ccd687bcadf1351f37e8ab21ee87357fc2234f"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/159x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/format/webp/gazprom-neft-ntc.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/159x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 26580,
+      "sha256": "799556eaca945acfe2c96bc0e6861468d4cc5e2655c0191c2b81fc264da85a04"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/192x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/192x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6239-6335-4630-a436-306430303038/-/resize/192x/-/format/webp/gazprom-neft-ntc.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 5718,
+      "sha256": "3a49bed32410c607b2739064fb55cb9778bb7fc47667cc510426f4d86c8e2c59"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/153x/-/format/webp/btk-group_2.png.webp",
+      "final_url": "https://static.tildacdn.com/tild6533-3466-4662-b930-363832313263/btk-group_2.png",
+      "path": "assets/optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/153x/-/format/webp/btk-group_2.png.webp",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 64523,
+      "sha256": "a83a3f51c6dd6300731e9bfa4701383f5b87bda7366d1e02c7ffb1280df3d03d"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/159x/-/format/webp/btk-group_2.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/format/webp/btk-group_2.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/159x/-/format/webp/btk-group_2.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 23468,
+      "sha256": "40225461e56f5bdec1e522eee67e54b233bf5ca6b639db3a74a40e0d4d7b7593"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/192x/-/format/webp/btk-group_2.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/192x/-/format/webp/btk-group_2.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6533-3466-4662-b930-363832313263/-/resize/192x/-/format/webp/btk-group_2.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 2648,
+      "sha256": "8deb9d11e26595b160110b218b649279509579bb872948963216e227afb55271"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/279x91/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/279x91/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/279x91/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 6594,
+      "sha256": "3944b105eb0c9ef7c22734ec407e4bf34aebce94af3d46bde46264da2cb15a14"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/344x168/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/344x168/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6630-3866-4464-b334-363633653431/-/cover/344x168/center/center/-/format/webp/image-Photoroom_-_20.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 7868,
+      "sha256": "ba486e9ecb2cd5c96df441b846cef2dae812d0751e39bea146129021a5d3d55c"
+    },
+    {
       "url": "https://optim.tildacdn.com/tild6631-3639-4864-b139-666430353437/-/format/webp/-5_1.webp",
-      "final_url": "https://static.tildacdn.com/tild6631-3639-4864-b139-666430353437/-5_1.webp",
+      "final_url": "https://optim.tildacdn.com/tild6631-3639-4864-b139-666430353437/-/format/webp/-5_1.webp",
       "path": "assets/optim.tildacdn.com/tild6631-3639-4864-b139-666430353437/-/format/webp/-5_1.webp",
       "status": 200,
       "content_type": "image/webp",
       "bytes": 433138,
       "sha256": "3d82c48695d800eabc8decfe2e5ea4fae64ec355845793f4ace1e3361ac1ea5e"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/1000x500/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/1000x500/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/1000x500/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 10476,
+      "sha256": "084e3666db749926397baa097c93837e342f1bd3559142f892948717c6a2f0ff"
+    },
+    {
+      "url": "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/500x700/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "final_url": "https://optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "path": "assets/optim.tildacdn.com/tild6666-3239-4132-b438-383636326463/-/resize/500x700/-/format/webp/49205ce1-f0e3-4930-b.png.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 16460,
+      "sha256": "a7f52f54c4d779c054830339be5868c1e13505de7453af949e87767d2e4a1e9f"
     },
     {
       "url": "https://static.tildacdn.com/css/tilda-cards-1.0.min.css",
