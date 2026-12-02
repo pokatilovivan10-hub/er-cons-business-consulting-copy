@@ -1,0 +1,23 @@
+.er-hero{--ink:#17365c;--paper:#f4f6fa;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+.er-hero *{box-sizing:border-box}
+.er-hero .er-wrap{width:min(1194px,100%);margin:auto;padding-inline:clamp(20px,5vw,56px)}
+.er-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px;border-bottom:1px solid #d6dfe9}
+.er-wordmark{font-size:23px;font-weight:800;letter-spacing:.08em}
+.er-top nav{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:15px}
+.er-hero .er-top a,.er-hero .er-secondary{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.er-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,72px);padding-block:clamp(28px,6vw,78px)}
+.er-hero h1{font-size:clamp(31px,4.1vw,56px);line-height:1.08;letter-spacing:-.035em;margin:8px 0 20px;font-weight:740;max-width:19ch}
+.er-kicker{font-size:14px;font-weight:700;letter-spacing:.05em}
+.er-proof{font-size:clamp(17px,2vw,22px);line-height:1.3;margin:0 0 9px;font-weight:700}
+.er-detail{font-size:16px;line-height:1.5;margin:0 0 22px;max-width:48ch}
+.er-hero a.er-cta{display:inline-block;background:var(--ink);color:#fff;padding:13px 17px;border-radius:8px;text-decoration:none;font-weight:700;line-height:1.35}
+.er-hero a:focus-visible{outline:2px solid #bc5521;outline-offset:4px}
+.er-caption{font-size:13px;line-height:1.4;margin:8px 0 0}
+.er-profile{margin:0;background:#e6edf5;border:1px solid #d6dfe9;border-radius:18px;overflow:hidden}
+.er-portrait{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:center 32%;aspect-ratio:4/3}
+.er-profile figcaption{padding:14px 18px;font-size:14px;line-height:1.45}
+.er-name{display:block;font-size:20px;font-weight:750}
+.er-badges{display:flex;align-items:center;gap:14px;margin-top:12px}
+.er-badges img{max-width:95px;height:26px;object-fit:contain}
+@media(max-width:700px){.er-grid{grid-template-columns:1fr}.er-profile{display:grid;grid-template-columns:minmax(80px,33%) 1fr}.er-portrait{height:100%;min-height:140px;aspect-ratio:auto}.er-name{font-size:17px}.er-profile figcaption{padding:10px}.er-badges{gap:7px}.er-badges img{max-width:70px;height:20px}.er-top{padding-block:13px}.er-hero h1{margin-bottom:13px}}
+@media(max-width:420px){.er-grid{gap:16px;padding-block:20px}.er-top nav{gap:10px 16px}.er-hero h1{font-size:clamp(28px,7.8vw,32px)}.er-detail{font-size:15px;margin-bottom:14px}.er-kicker{margin:0}.er-profile figcaption{font-size:13px}}
