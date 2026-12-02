@@ -14,10 +14,18 @@
 .er-hero a:focus-visible{outline:2px solid #bc5521;outline-offset:4px}
 .er-caption{font-size:13px;line-height:1.4;margin:8px 0 0}
 .er-profile{margin:0;background:#e6edf5;border:1px solid #d6dfe9;border-radius:18px;overflow:hidden}
-.er-portrait{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:center 32%;aspect-ratio:4/3}
+.er-portrait{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;object-position:center}
 .er-profile figcaption{padding:14px 18px;font-size:14px;line-height:1.45}
 .er-name{display:block;font-size:20px;font-weight:750}
 .er-badges{display:flex;align-items:center;gap:14px;margin-top:12px}
 .er-badges img{max-width:95px;height:26px;object-fit:contain}
 @media(max-width:700px){.er-grid{grid-template-columns:1fr}.er-profile{display:grid;grid-template-columns:minmax(80px,33%) 1fr}.er-portrait{height:100%;min-height:140px;aspect-ratio:auto}.er-name{font-size:17px}.er-profile figcaption{padding:10px}.er-badges{gap:7px}.er-badges img{max-width:70px;height:20px}.er-top{padding-block:13px}.er-hero h1{margin-bottom:13px}}
 @media(max-width:420px){.er-grid{gap:16px;padding-block:20px}.er-top nav{gap:10px 16px}.er-hero h1{font-size:clamp(28px,7.8vw,32px)}.er-detail{font-size:15px;margin-bottom:14px}.er-kicker{margin:0}.er-profile figcaption{font-size:13px}}
+
+/* Original homepage artwork; the checklist keeps its light theme. */
+#rec2642487701.er-hero{background:#17365c url("assets/optim.tildacdn.com/tild6235-3835-4362-a137-376235396239/-/format/webp/2cbcd16b-fb59-4757-b.png.webp") center center/cover no-repeat;color:#fff}
+#rec2642487701 .er-top{border-color:#ffffff45}
+#rec2642487701 .er-top a,#rec2642487701 .er-secondary{color:#fff}
+#rec2642487701 h1{color:#d1e3f6}
+#rec2642487701 .er-profile{color:var(--ink)}
+#rec2642487701 .er-cta{background:#d1e3f6;color:var(--ink)}
