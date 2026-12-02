@@ -29,14 +29,14 @@
 #rec2642487701 h1{color:#d1e3f6}
 #rec2642487701 .er-profile{color:var(--ink)}
 #rec2642487701 .er-cta{background:#d1e3f6;color:var(--ink)}
-#rec2642487701 .er-profile{color:#fff;background:radial-gradient(ellipse at 56% 37%,#a7c7ec55,transparent 71%);border:0;overflow:visible}
+#rec2642487701 .er-profile{color:#fff;background:transparent;border:1px solid #fff;padding:10px;overflow:visible}
 #rec2642487701 .er-profile figcaption{padding:10px 0 0}
 #rec2642487701 .er-role{display:block;color:#e3efff;font-size:15px;font-weight:650}
 #rec2642487701 .er-badges{flex-wrap:wrap;gap:6px;margin-top:8px}
 #rec2642487701 .er-badges span{padding:4px 8px;border:1px solid #d1e3f67a;border-radius:6px;background:#102c50a8;color:#fff;font-size:12px}
 .er-actions{display:flex;flex-wrap:wrap;gap:8px}
 #rec2642487701 .er-cta-secondary{background:#102c50c9;color:#fff;border:1px solid #d1e3f6}
-@media(max-width:700px){#rec2642487701 .er-profile{gap:10px;align-items:center;background:radial-gradient(ellipse at 19% 46%,#a7c7ec55,transparent 54%)}}
+@media(max-width:700px){#rec2642487701 .er-profile{gap:10px;align-items:center}}
 #rec2642487701 .er-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
 #rec2642487701 .er-portrait{max-height:495px}
 #rec2642487701 .er-badges img{max-width:min(100%,108px);height:30px}
