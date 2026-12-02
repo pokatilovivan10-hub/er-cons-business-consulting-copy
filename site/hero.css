@@ -43,3 +43,17 @@
 #rec2642487701 .er-badges{gap:10px}
 @media(min-width:701px){#rec2642487701 .er-grid{padding-block:26px 34px}}
 @media(max-width:700px){#rec2642487701 .er-grid{grid-template-columns:1fr}#rec2642487701 .er-profile{grid-template-columns:minmax(0,47%) minmax(0,1fr)}#rec2642487701 .er-portrait{width:100%;height:auto;min-height:0}#rec2642487701 .er-badges img{height:20px;max-width:100%}}
+#rec2642487701 h1{font-size:clamp(28px,4vw,55px);max-width:none}
+.er-hero button.er-cta{font:inherit;font-weight:700;border:0;border-radius:8px;padding:13px 17px;cursor:pointer}
+.er-hero button:focus-visible{outline:2px solid #bc5521;outline-offset:3px}
+#er-quiz{box-sizing:border-box;width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:16px;padding:24px;color:#17365c;background:#f4f6fa;font:16px/1.45 Inter,Arial,sans-serif}
+#er-quiz::backdrop{background:#071c36b8}
+#er-quiz h2{margin:0 36px 16px 0}
+#er-quiz fieldset{margin:0;padding:0;border:0}
+#er-quiz legend{font-weight:700;margin-bottom:8px}
+#er-quiz label:not([hidden]){display:flex;align-items:baseline;gap:8px;margin:8px 0}
+#er-quiz label input[type=text]{min-width:0;width:100%;padding:5px}
+#er-quiz #er-other:not([hidden]){flex-direction:column}
+#er-quiz-error{color:#951f1f}
+#er-quiz button,#er-quiz a.er-channel{display:inline-block;background:#17365c;color:#fff;border:0;padding:8px 12px;border-radius:6px;cursor:pointer;text-decoration:none;margin:4px 2px}
+#er-quiz .er-quiz-close{position:absolute;top:10px;right:10px}
