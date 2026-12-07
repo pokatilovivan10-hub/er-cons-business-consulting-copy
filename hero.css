@@ -57,3 +57,6 @@
 #er-quiz-error{color:#951f1f}
 #er-quiz button,#er-quiz a.er-channel{display:inline-block;background:#17365c;color:#fff;border:0;padding:8px 12px;border-radius:6px;cursor:pointer;text-decoration:none;margin:4px 2px}
 #er-quiz .er-quiz-close{position:absolute;top:10px;right:10px}
+
+/* The original duplicated lead form is served by Tilda below the iframe. */
+#rec2707803401{display:none!important}
