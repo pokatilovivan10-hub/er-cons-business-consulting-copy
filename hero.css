@@ -60,3 +60,5 @@
 
 /* The original duplicated lead form is served by Tilda below the iframe. */
 #rec2707803401{display:none!important}
+/* Footer is rendered as the final Tilda block, after the native lead form. */
+#rec2638061201{display:none!important}
