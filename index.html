@@ -110,49 +110,57 @@ window.tildastatcookie='no';setTimeout(function(){(function(d,w,k,o,g) {var n=d.
 (function () {
   const form = document.querySelector('#form6625333001');
   if (!form) return;
+  const endpoint = 'https://formsubmit.co/info@er-cons.ru';
   const success = form.querySelector('.js-successbox');
   const errors = form.querySelectorAll('.js-errorbox-all');
-  const endpoint = 'https://formsubmit.co/ajax/info@er-cons.ru';
-  form.addEventListener('submit', async function (event) {
+  const sinkName = 'econs-email-delivery';
+
+  let sink = document.querySelector('iframe[name="' + sinkName + '"]');
+  if (!sink) {
+    sink = document.createElement('iframe');
+    sink.name = sinkName;
+    sink.hidden = true;
+    sink.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(sink);
+  }
+  form.action = endpoint;
+  form.method = 'POST';
+  form.target = sinkName;
+  form.noValidate = true;
+
+  function hidden(name, value) {
+    let input = form.querySelector('input[name="' + name + '"]');
+    if (!input) {
+      input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = name;
+      form.appendChild(input);
+    }
+    input.value = value;
+  }
+  hidden('_subject', 'Новая заявка с er-cons.pro');
+  hidden('_template', 'table');
+  hidden('_captcha', 'false');
+  hidden('source', 'er-cons.pro');
+
+  form.addEventListener('submit', function (event) {
     event.preventDefault();
-    event.stopImmediatePropagation();
     const name = form.querySelector('[name="Name"]').value.trim();
     const phone = form.querySelector('[name="Phone"]').value.trim();
-    const task = form.querySelector('[name="Коротко о задаче"]').value.trim();
     const consent = form.querySelector('[name="Checkbox"]').checked;
     if (!name || !phone || !consent) {
       errors.forEach(function (el) { el.style.display = 'block'; });
       return;
     }
-    const button = form.querySelector('[type="submit"]');
-    button.disabled = true;
-    button.querySelector('.t-btnflex__text').textContent = 'Отправляем…';
-    try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          name: name,
-          phone: phone,
-          task: task || 'Не указано',
-          source: 'er-cons.pro',
-          _subject: 'Новая заявка с er-cons.pro',
-          _template: 'table',
-          _captcha: 'false'
-        })
-      });
-      const result = await response.json().catch(function () { return {}; });
-      if (!response.ok || result.success === 'false') throw new Error(result.message || 'Ошибка отправки');
-      form.querySelector('.t-form__inputsbox').style.display = 'none';
-      if (success) { success.textContent = 'Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время.'; success.style.display = 'block'; }
-    } catch (error) {
-      errors.forEach(function (el) { el.style.display = 'block'; });
-      const box = form.querySelector('.js-errorbox-all .js-rule-error-all');
-      if (box) box.textContent = 'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам в Telegram.';
-    } finally {
-      button.disabled = false;
-      button.querySelector('.t-btnflex__text').textContent = 'Отправить заявку';
+    errors.forEach(function (el) { el.style.display = 'none'; });
+    // Native submission to a hidden frame: no external response can freeze the page.
+    HTMLFormElement.prototype.submit.call(form);
+    const inputs = form.querySelector('.t-form__inputsbox');
+    if (inputs) inputs.style.display = 'none';
+    if (success) {
+      success.textContent = 'Спасибо! Заявка отправлена. Мы свяжемся с вами в ближайшее время.';
+      success.style.display = 'block';
     }
-  }, true);
+  });
 }());
 </script>
